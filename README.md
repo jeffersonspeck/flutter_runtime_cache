@@ -48,4 +48,3 @@ flutter run
 ## API usada
 
 - DummyJSON Products API
-# flutter_runtime_cache
