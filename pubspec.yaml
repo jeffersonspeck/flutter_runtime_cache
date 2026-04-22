@@ -1,0 +1,19 @@
+name: flutter_cache_demo_full
+description: Demo app for latency, responsiveness, and cache strategies in Flutter.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  http: ^1.2.1
+  provider: ^6.1.2
+  shared_preferences: ^2.2.3
+  cached_network_image: ^3.3.1
+
+flutter:
+  uses-material-design: true
